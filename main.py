@@ -15,7 +15,7 @@ import musicLibrary
 
 recognizer = sr.Recognizer()
 
-NEWS_API_KEY = "05b3e3d965c84a88b3da1038360667e3"
+NEWS_API_KEY = "YOUR_NEWS_API_KEY"  # Replace with your actual News API key
 
 pygame.mixer.init()
 
